@@ -2,24 +2,22 @@
   "schema": 1,
   "package": "app.waid",
   "channel": "stable",
-  "version": "0.1.53",
-  "versionCode": 57,
-  "publishedAt": "2026-12-02",
+  "version": "0.1.54",
+  "versionCode": 58,
+  "publishedAt": "2026-12-03",
   "page": "https://gitee.com/yang19991111/Waid/releases",
   "notes": [
-    "主页柱状图改为每小时一格，横轴标 0 / 6 / 12 / 18 / 23",
-    "统计卡新增「柱状图 / 报表」切换：报表给出总次数、有目的比例、日均的变化",
-    "时间范围新增「自定义」，可点选任意起止日期，最多 180 天",
-    "三张 chip 改为标签在上、数值在下，长时间不再挤掉标签",
-    "久用提醒文案改为「已连续使用」"
+    "主页图表卡新增「柱状图 / 报表」，报表与前一日对比",
+    "指标命名收敛：解锁次数、使用时长；总次数、有目的占比、日均无目的；次均、日均、单次最长",
+    "报表涨跌按好坏上色（砖红/灰绿），可在外观里切换 趋势 / 性质 / 关闭"
   ],
   "apk": {
-    "name": "Waid-0.1.53-release.apk",
+    "name": "Waid-0.1.54-release.apk",
     "size": 2623088,
-    "sha256": "fe2f968c1fe34ed2f09938867f7df980a7fa463fcb7eb4224239926f53b13f1d",
+    "sha256": "a50f846b4a69e90ad8a1684b0b70b0e553fc016ca98116a27399a435e1c4e4fe",
     "urls": [
-      "https://gitee.com/yang19991111/Waid/releases/download/android-v0.1.53/Waid-0.1.53-release.apk",
-      "https://github.com/Alpraline1999/Waid/releases/download/android-v0.1.53/Waid-0.1.53-release.apk"
+      "https://gitee.com/yang19991111/Waid/releases/download/android-v0.1.54/Waid-0.1.54-release.apk",
+      "https://github.com/Alpraline1999/Waid/releases/download/android-v0.1.54/Waid-0.1.54-release.apk"
     ]
   }
 }
