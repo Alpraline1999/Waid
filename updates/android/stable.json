@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "package": "app.waid",
+  "channel": "stable",
+  "version": "0.1.52",
+  "versionCode": 56,
+  "publishedAt": "2026-12-02",
+  "page": "https://gitee.com/yang19991111/Waid/releases",
+  "notes": [
+    "浮窗、卡片小字与统计页时长统一为 h min 格式，数字大、单位小",
+    "久用提醒不再少报一分钟：设置 15 分钟就显示 15 分",
+    "设置页新增检查更新与手动更新，检测到新版本时版本号右上角出现红点",
+    "联网时每小时自动检测一次更新"
+  ],
+  "apk": {
+    "name": "Waid-0.1.52-release.apk",
+    "size": 2606704,
+    "sha256": "fa1e2694f875fc2dadf5b82e426ee98eb677c89997caabe2e32b1c2d6b9ecfdb",
+    "urls": [
+      "https://gitee.com/yang19991111/Waid/releases/download/android-v0.1.52/Waid-0.1.52-release.apk",
+      "https://github.com/Alpraline1999/Waid/releases/download/android-v0.1.52/Waid-0.1.52-release.apk"
+    ]
+  }
+}
