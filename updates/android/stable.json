@@ -2,22 +2,22 @@
   "schema": 1,
   "package": "app.waid",
   "channel": "stable",
-  "version": "0.1.54",
-  "versionCode": 58,
+  "version": "0.1.55",
+  "versionCode": 59,
   "publishedAt": "2026-12-03",
   "page": "https://gitee.com/yang19991111/Waid/releases",
   "notes": [
-    "主页图表卡新增「柱状图 / 报表」，报表与前一日对比",
-    "指标命名收敛：解锁次数、使用时长；总次数、有目的占比、日均无目的；次均、日均、单次最长",
-    "报表涨跌按好坏上色（砖红/灰绿），可在外观里切换 趋势 / 性质 / 关闭"
+    "修复主页与统计页「次均」「单次最长」口径不一致：统一按会话统计",
+    "报表变化改为统一尺寸的胶囊，涨跌颜色更清楚",
+    "切换页面后保留各页状态：报表/柱状图选择、选中的日期与柱子不再重置"
   ],
   "apk": {
-    "name": "Waid-0.1.54-release.apk",
+    "name": "Waid-0.1.55-release.apk",
     "size": 2623088,
-    "sha256": "a50f846b4a69e90ad8a1684b0b70b0e553fc016ca98116a27399a435e1c4e4fe",
+    "sha256": "12771f6a51050c8fb5fa719bc5b7a8b1ca48079262801d0625380e618c095b05",
     "urls": [
-      "https://gitee.com/yang19991111/Waid/releases/download/android-v0.1.54/Waid-0.1.54-release.apk",
-      "https://github.com/Alpraline1999/Waid/releases/download/android-v0.1.54/Waid-0.1.54-release.apk"
+      "https://gitee.com/yang19991111/Waid/releases/download/android-v0.1.55/Waid-0.1.55-release.apk",
+      "https://github.com/Alpraline1999/Waid/releases/download/android-v0.1.55/Waid-0.1.55-release.apk"
     ]
   }
 }
